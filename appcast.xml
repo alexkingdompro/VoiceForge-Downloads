@@ -1,0 +1,23 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>VoiceForge</title>
+        <item>
+            <title>0.9.1</title>
+            <pubDate>Sun, 22 Nov 2026 16:19:24 +0400</pubDate>
+            <sparkle:version>21</sparkle:version>
+            <sparkle:shortVersionString>0.9.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Результат обработки сразу открывается в режиме B «После очистки».
+- Пробел запускает и приостанавливает воспроизведение на экране результата.
+- В настройках работает проверка обновлений через подписанный канал Sparkle.
+]]></description>
+            <enclosure url="https://github.com/alexkingdompro/VoiceForge-Downloads/releases/download/v0.9.1/VoiceForge-AppleSilicon.zip" length="25536738" type="application/octet-stream" sparkle:edSignature="W5eblS4Ty/R0qKqZomvuKNqYYtcaYRj0GsOgwCSY7xZTMHDEwWHkcIY9Onoxev4ti84pUyxubs5FNAmzX7pyCg=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: r/Ajlp8VjhLZI+IqQzwmhhvMynpr8LReai4piY1/AXF09IXtYKhVayTlfhP9t/5QZqp+GIhKOzxKC+dx7xd8Cw==
+length: 1628
+-->
