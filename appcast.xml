@@ -4,6 +4,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>VoiceForge</title>
         <item>
+            <title>0.9.2</title>
+            <pubDate>Mon, 14 Dec 2026 17:36:11 +0400</pubDate>
+            <sparkle:version>22</sparkle:version>
+            <sparkle:shortVersionString>0.9.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Удаление фоновой музыки теперь использует встроенную модель HTDemucs через Core ML. Загрузка модели при первом запуске больше не требуется.
+- Удаление музыки и Studio Voice проверены отдельно и вместе на минутном видео с речью и фоном.
+- Экран обработки показывает текущий этап. VoiceForge ограничивает обработку одним заданием и завершает процесс отделения голоса при выходе из приложения.
+- Требуется Mac с Apple Silicon и macOS 14 или новее.
+]]></description>
+            <enclosure url="https://github.com/alexkingdompro/VoiceForge-Downloads/releases/download/v0.9.2/VoiceForge-AppleSilicon.zip" length="97571126" type="application/octet-stream" sparkle:edSignature="1n3dHupFFPzJUjSEB07BEtAZEf3nTdMq6d6s7C3jza0eRPiuLwm/RLuZdnOvk9J4jYLDlLeV9KRW+OOorWnLDA=="></enclosure>
+        </item>
+        <item>
             <title>0.9.1</title>
             <pubDate>Sun, 22 Nov 2026 16:19:24 +0400</pubDate>
             <sparkle:version>21</sparkle:version>
@@ -18,6 +32,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: r/Ajlp8VjhLZI+IqQzwmhhvMynpr8LReai4piY1/AXF09IXtYKhVayTlfhP9t/5QZqp+GIhKOzxKC+dx7xd8Cw==
-length: 1628
+edSignature: 2Kd4EmeifSH/QuhwG+VtvNLRzlyiY6E0Acq6dT78mPFIY2lNqYg/Lb59P9pPyb2J5RKkXMslLDUFuqXRO1scBQ==
+length: 3185
 -->

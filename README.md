@@ -2,9 +2,9 @@
 
 **Быстрая обработка голоса. Бесплатное скачивание.**
 
-## [⬇ Скачать VoiceForge для Mac](https://github.com/alexkingdompro/VoiceForge-Downloads/releases/download/v0.9.1/VoiceForge-0.9.1-AppleSilicon.dmg)
+## [⬇ Скачать VoiceForge для Mac](https://github.com/alexkingdompro/VoiceForge-Downloads/releases/download/v0.9.2/VoiceForge-0.9.2-AppleSilicon.dmg)
 
-Версия 0.9.1. [Скачать ZIP](https://github.com/alexkingdompro/VoiceForge-Downloads/releases/latest/download/VoiceForge-AppleSilicon.zip).
+Версия 0.9.2. [Скачать ZIP](https://github.com/alexkingdompro/VoiceForge-Downloads/releases/latest/download/VoiceForge-AppleSilicon.zip).
 
 **Требования:** Mac с Apple Silicon (M1, M2, M3 или новее), macOS 14 или новее.
 Эта сборка не предназначена для Intel Mac или Windows.
@@ -22,7 +22,7 @@
 
 ## Обновления
 
-Пользователям 0.9.0 и более ранних версий нужно один раз установить 0.9.1 вручную. Дальнейшие обновления доступны в приложении через **Настройки → Проверить обновления**.
+Пользователям 0.9.0 и более ранних версий нужно установить актуальную версию вручную. Дальнейшие обновления доступны в приложении через **Настройки → Проверить обновления**.
 
 ## Возможности
 
@@ -33,8 +33,7 @@
 - Компрессор, лимитер и максимайзер.
 - Экспорт WAV, M4A/AAC и MP3.
 
-Обработка выполняется на компьютере. При первом использовании удаления музыки
-потребуется интернет для загрузки модели (около 84 МБ). Качество обработки зависит от исходной записи.
+Обе модели входят в приложение. Удаление музыки и Studio Voice работают на компьютере без интернета. Качество обработки зависит от исходной записи.
 
 ## Загрузки и обратная связь
 
